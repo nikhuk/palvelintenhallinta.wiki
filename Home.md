@@ -2,9 +2,9 @@ Palvelinten hallinta 2021 ICT4TN022-3009
 
 Tämän sivuston tehtävät ja sisältö pohjautuvat Tero Karvisen Palvelinten hallinta kurssiin. (https://terokarvinen.com/)
 
-Alkuperäiset tehtävien palautukset ja niihin liittyvät materiaalit on julkaistu tässä samassa repossa "code" osiossa.
+Tehtävät on alkuperäisesti palautettu tälle sivustolle "code" osioon, sekä osoitteesseen [nikohukkanen.me](https://nikohukkanen.me/palvelintenhallinta.html). Tehtävät on kasattu Wiki sivustolle, jotta niitä olisi helpompi käydä läpi.
 
-Niko Hukkanen 6.4.2021
+Niko Hukkanen 18.5.2021
 
 Haaga-Helia ammattikorkeakoulu
 
